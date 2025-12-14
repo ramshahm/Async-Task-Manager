@@ -1,7 +1,4 @@
-/***********************
- * Async Smart Task Manager
- * Pure JavaScript Project
- ************************/
+
 
 /* ===== DOM ELEMENTS ===== */
 const taskInput = document.getElementById("taskInput");
